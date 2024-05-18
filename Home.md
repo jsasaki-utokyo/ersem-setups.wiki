@@ -1,4 +1,4 @@
-# GOTM: ERSEM in a water column[](https://ersem.readthedocs.io/en/latest/tutorials/gotm.html#gotm-ersem-in-a-water-column)
+# GOTM: ERSEM in a water column [Reference](https://ersem.readthedocs.io/en/latest/tutorials/gotm.html#gotm-ersem-in-a-water-column)
 Building instructions for GOTM-FABM-ERSEM are given [here](https://github.com/jsasaki-utokyo/ersem/wiki#installing-ersem-gotm-on-linux).
 
 ## Setting up L4 example
